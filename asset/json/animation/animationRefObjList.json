@@ -1,0 +1,20 @@
+{
+    "list": [
+        null,
+        "碰撞范围"
+    ],
+    "typeTreeNode": {
+        "isDirectory": true,
+        "children": [],
+        "isOpen": true,
+        "name": "[#GAME_DIRECTORY]"
+    },
+    "dataShowMode": 0,
+    "data": {
+        "1": {
+            "color": "#ff0000",
+            "line": true,
+            "id": 1
+        }
+    }
+}

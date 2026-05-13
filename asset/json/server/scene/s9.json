@@ -1,0 +1,1216 @@
+{
+    "sceneObjects": [
+        {
+            "modelID": 1,
+            "index": 0,
+            "name": "通往研究所入口",
+            "x": 16,
+            "y": 863,
+            "z": 0,
+            "materialData": [
+                {
+                    "materials": []
+                }
+            ],
+            "avatarID": 0,
+            "avatarOri": 2,
+            "avatarAct": 1,
+            "avatarFPS": 12,
+            "avatarFrame": 1,
+            "avatarAlpha": 1,
+            "avatarHue": 0,
+            "shadowEnable": false,
+            "shadowWidth": 30,
+            "shadowHeight": 15,
+            "shadowAlpha": 0.5,
+            "displayList": {
+                "avatar": {
+                    "type": 1,
+                    "id": 0
+                }
+            },
+            "moduleDisplayList": [
+                {},
+                {}
+            ],
+            "layerLevel": 1,
+            "autoPlayEnable": true,
+            "scale": 1,
+            "playerUID": 0,
+            "hasCommand": [],
+            "moduleIDs": [
+                1,
+                7
+            ],
+            "hideOriBox": null
+        }
+    ],
+    "customCommands": [
+        []
+    ],
+    "customAttributes": [
+        {
+            "isOrnament": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "rectLeftLineThrough": {
+                "varType": 2,
+                "value": true,
+                "copy": false
+            },
+            "rectRightLineThrough": {
+                "varType": 2,
+                "value": true,
+                "copy": false
+            },
+            "rectTopLineThrough": {
+                "varType": 2,
+                "value": true,
+                "copy": false
+            },
+            "rectBottomLineThrough": {
+                "varType": 2,
+                "value": true,
+                "copy": false
+            },
+            "touchTrigger": {
+                "varType": 3,
+                "value": {
+                    "specialEvent": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "onlyPlayerTouch": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "removeEventWhenTouch": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "addEventWhenAway": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchTargetForce": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchEnabled2": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchSelfForce": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchTargetForce2": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce2": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled3": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchTargetForce3": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce3": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled0": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchTargetForce0": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce0": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled1": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchTargetForce1": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce1": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "keyInput0": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput0": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput1": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput1": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput2": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput2": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput3": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput3": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayEnabled2": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awaySelfForce": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayTargetForce2": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce2": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled3": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce3": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce3": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled0": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce0": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce0": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled1": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce1": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce1": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchTargetForce_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchEnabled2_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchSelfForce_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchTargetForce2_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce2_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled3_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchTargetForce3_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce3_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled0_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchTargetForce0_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce0_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchEnabled1_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "touchTargetForce1_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "touchSelfForce1_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "keyInput0_A": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput0_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput_A": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput1_A": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput1_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput2_A": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput2_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "keyInput3_A": {
+                        "varType": 3,
+                        "value": {
+                            "isMulKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "key": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKey": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "systemKeys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "keys": {
+                                "varType": 6,
+                                "value": [],
+                                "copy": false
+                            },
+                            "mulKeyType": {
+                                "varType": 0,
+                                "value": 0,
+                                "copy": false
+                            },
+                            "CTRL": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "SHIFT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            },
+                            "ALT": {
+                                "varType": 2,
+                                "value": false,
+                                "copy": false
+                            }
+                        },
+                        "copy": false
+                    },
+                    "needKeyInput3_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayEnabled2_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awaySelfForce_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayTargetForce2_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce2_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled3_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce3_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce3_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled0_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce0_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce0_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awayEnabled1_A": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "awayTargetForce1_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "awaySelfForce1_A": {
+                        "varType": 0,
+                        "value": 0,
+                        "copy": false
+                    },
+                    "playerJumpListen": {
+                        "varType": 2,
+                        "value": false,
+                        "copy": false
+                    },
+                    "playerJumpEvent": {
+                        "varType": 1,
+                        "value": "",
+                        "copy": false
+                    }
+                },
+                "copy": false
+            },
+            "dynamic": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "dynamicCollisionEnabled": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "fixOri": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "autoMove": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "moveType": {
+                "varType": 0,
+                "value": 0,
+                "copy": false
+            },
+            "moveSpeed": {
+                "varType": 0,
+                "value": 500,
+                "copy": false
+            },
+            "moveStartType": {
+                "varType": 0,
+                "value": 0,
+                "copy": false
+            },
+            "isRelativeMovement": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "moveLine": {
+                "varType": 9,
+                "value": [],
+                "copy": false
+            },
+            "gravity": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "hide": {
+                "varType": 2,
+                "value": true,
+                "copy": false
+            },
+            "defBehavior": {
+                "varType": 1,
+                "value": "",
+                "copy": false
+            },
+            "totalJumpTimes": {
+                "varType": 0,
+                "value": 0,
+                "copy": false
+            },
+            "actionPriority": {
+                "varType": 0,
+                "value": 0,
+                "copy": false
+            },
+            "forceArr": {
+                "varType": 11,
+                "value": [],
+                "copy": false
+            },
+            "isDead": {
+                "varType": 2,
+                "value": false,
+                "copy": false
+            },
+            "currentJumpTimes": {
+                "varType": 0,
+                "value": 0,
+                "copy": false
+            },
+            "touchGroundForceRecord": {
+                "varType": 8,
+                "value": [],
+                "copy": false
+            }
+        }
+    ],
+    "modulesCustomAttributes": [
+        [
+            {
+                "shape": {
+                    "varType": 1,
+                    "value": "asset/image/shape/hide/Down.png",
+                    "copy": false
+                },
+                "grid9": {
+                    "varType": 1,
+                    "value": "",
+                    "copy": false
+                },
+                "width": {
+                    "varType": 0,
+                    "value": 1601,
+                    "copy": false
+                },
+                "height": {
+                    "varType": 0,
+                    "value": 28,
+                    "copy": false
+                },
+                "alpha": {
+                    "varType": 0,
+                    "value": 1,
+                    "copy": false
+                },
+                "flip": {
+                    "varType": 2,
+                    "value": false,
+                    "copy": false
+                },
+                "isTile": {
+                    "varType": 2,
+                    "value": true,
+                    "copy": false
+                },
+                "offsetX": {
+                    "varType": 0,
+                    "value": -16,
+                    "copy": false
+                },
+                "offsetY": {
+                    "varType": 0,
+                    "value": 0,
+                    "copy": false
+                }
+            },
+            {
+                "toScene": {
+                    "varType": 12,
+                    "value": {
+                        "isVer": false,
+                        "id": 1,
+                        "x": 4848,
+                        "y": 48,
+                        "isCell": false,
+                        "ori": 0
+                    },
+                    "copy": false
+                },
+                "boundaryMode": {
+                    "varType": 2,
+                    "value": true,
+                    "copy": false
+                },
+                "needInputKey": {
+                    "varType": 2,
+                    "value": false,
+                    "copy": false
+                },
+                "key": {
+                    "varType": 3,
+                    "value": {
+                        "isMulKey": {
+                            "varType": 0,
+                            "value": 0,
+                            "copy": false
+                        },
+                        "key": {
+                            "varType": 0,
+                            "value": 0,
+                            "copy": false
+                        },
+                        "systemKey": {
+                            "varType": 0,
+                            "value": 0,
+                            "copy": false
+                        },
+                        "systemKeys": {
+                            "varType": 6,
+                            "value": [],
+                            "copy": false
+                        },
+                        "keys": {
+                            "varType": 6,
+                            "value": [],
+                            "copy": false
+                        },
+                        "mulKeyType": {
+                            "varType": 0,
+                            "value": 0,
+                            "copy": false
+                        },
+                        "CTRL": {
+                            "varType": 2,
+                            "value": false,
+                            "copy": false
+                        },
+                        "SHIFT": {
+                            "varType": 2,
+                            "value": false,
+                            "copy": false
+                        },
+                        "ALT": {
+                            "varType": 2,
+                            "value": false,
+                            "copy": false
+                        }
+                    },
+                    "copy": false
+                },
+                "onEvent": {
+                    "varType": 1,
+                    "value": "",
+                    "copy": false
+                }
+            }
+        ]
+    ],
+    "customAttributesCaches": [],
+    "modulesCustomAttributesCaches": [],
+    "events": [
+        {
+            "condition": [],
+            "customCommands": [
+                [],
+                [],
+                [],
+                [],
+                []
+            ]
+        }
+    ],
+    "statusPages": [
+        []
+    ],
+    "statusPagesSelectedIndexs": [],
+    "id": 9
+}

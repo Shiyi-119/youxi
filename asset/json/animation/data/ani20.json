@@ -1,0 +1,148 @@
+{
+    "totalFrame": 8,
+    "imageSources": [
+        null,
+        {
+            "x": 0,
+            "y": 0,
+            "width": 26,
+            "height": 26,
+            "url": "asset/image/avatar/character/bz_Daga/missile.png"
+        },
+        {
+            "x": -26,
+            "y": 0,
+            "width": 26,
+            "height": 26,
+            "url": "asset/image/avatar/character/bz_Daga/missile.png"
+        },
+        {
+            "x": -52,
+            "y": 0,
+            "width": 26,
+            "height": 26,
+            "url": "asset/image/avatar/character/bz_Daga/missile.png"
+        },
+        {
+            "x": -78,
+            "y": 0,
+            "width": 26,
+            "height": 26,
+            "url": "asset/image/avatar/character/bz_Daga/missile.png"
+        }
+    ],
+    "layers": [
+        {
+            "type": 0,
+            "name": "[#GAME_THE_TARGET_LAYER]",
+            "children": [],
+            "frames": [
+                {
+                    "index": 0,
+                    "frameinterpolationEnabled": true,
+                    "x": 0,
+                    "y": 0,
+                    "rotation": 0,
+                    "alpha": 1,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "materialData": [
+                        {
+                            "materials": []
+                        }
+                    ]
+                }
+            ],
+            "isHitEffect": false,
+            "ishide": false,
+            "islock": false
+        },
+        {
+            "type": 1,
+            "name": "layer2",
+            "children": [],
+            "frames": [
+                {
+                    "index": 0,
+                    "frameinterpolationEnabled": true,
+                    "materialData": [
+                        {
+                            "materials": []
+                        }
+                    ],
+                    "horizontalReversal": false,
+                    "x": -26,
+                    "y": -26,
+                    "rotation": 0,
+                    "alpha": 1,
+                    "width": 52,
+                    "height": 52,
+                    "imageSource": 1,
+                    "blendModeType": 0
+                },
+                {
+                    "index": 7,
+                    "frameinterpolationEnabled": true,
+                    "materialData": [
+                        {
+                            "materials": []
+                        }
+                    ],
+                    "horizontalReversal": false,
+                    "x": -26,
+                    "y": -26,
+                    "rotation": 0,
+                    "alpha": 1,
+                    "width": 52,
+                    "height": 52,
+                    "imageSource": 4,
+                    "blendModeType": 0,
+                    "signalId": 0
+                }
+            ],
+            "isHitEffect": false,
+            "ishide": false,
+            "islock": false
+        },
+        {
+            "type": 4,
+            "name": "子弹碰撞范围",
+            "children": [],
+            "frames": [
+                {
+                    "index": 0,
+                    "frameinterpolationEnabled": true,
+                    "radius": 50,
+                    "type": 0,
+                    "x": -14,
+                    "y": -18,
+                    "width": 28,
+                    "height": 34,
+                    "rotation": 0,
+                    "points": [
+                        0,
+                        0,
+                        100,
+                        0,
+                        50,
+                        -100
+                    ],
+                    "materialData": [
+                        {
+                            "materials": []
+                        }
+                    ]
+                }
+            ],
+            "isHitEffect": false,
+            "ishide": false,
+            "islock": false,
+            "refObjId": 1,
+            "line": true,
+            "color": "#ff7700"
+        }
+    ],
+    "isParticle": false,
+    "id": 20,
+    "particleData": null
+}

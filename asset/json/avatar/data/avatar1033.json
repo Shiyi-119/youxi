@@ -1,0 +1,1610 @@
+{
+    "picUrls": [
+        "asset/image/avatar/transfer/red/Transfer_1x2_2_0.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_4_0.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_1_0.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_3_0.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_2_1.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_2_2.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_2_3.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_2_4.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_1_1.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_1_2.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_1_3.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_1_4.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_3_1.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_3_2.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_3_3.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_3_4.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_4_1.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_4_2.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_4_3.png",
+        "asset/image/avatar/transfer/red/Transfer_1x2_4_4.png"
+    ],
+    "oriMode": 4,
+    "autoFlip": true,
+    "refObjs": {
+        "1": {
+            "y": -16,
+            "x": -32,
+            "height": 32,
+            "width": 64,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0
+        },
+        "2": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0
+        },
+        "3": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0
+        },
+        "4": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0
+        },
+        "5": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "6": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        }
+    },
+    "helperSetting": {
+        "1": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        },
+        "2": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "3": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "4": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "5": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "6": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        }
+    },
+    "helperType": 1,
+    "referenceMode": false,
+    "referenceID": 1,
+    "parts": [
+        {
+            "id": 0,
+            "showOnEditor": true,
+            "mouseEventEnabledInEditor": true,
+            "__partImgIndex": 0
+        }
+    ],
+    "actionListArr": [
+        {
+            "id": 1,
+            "frameImageInfo": [
+                [
+                    {
+                        "picUrlIndex": 0,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -31,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -31,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    }
+                ],
+                [
+                    {
+                        "picUrlIndex": 3,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -48,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -63,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0,
+                                "pointPostion": [
+                                    {
+                                        "x": -16,
+                                        "y": -63
+                                    },
+                                    {
+                                        "x": 16,
+                                        "y": -63
+                                    },
+                                    {
+                                        "x": 16,
+                                        "y": 1
+                                    },
+                                    {
+                                        "x": -16,
+                                        "y": 1
+                                    }
+                                ]
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0,
+                                "pointPostion": [
+                                    {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 100
+                                    },
+                                    {
+                                        "x": 0,
+                                        "y": 100
+                                    }
+                                ]
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0,
+                                "pointPostion": [
+                                    {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 100
+                                    },
+                                    {
+                                        "x": 0,
+                                        "y": 100
+                                    }
+                                ]
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0,
+                                "pointPostion": [
+                                    {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 100
+                                    },
+                                    {
+                                        "x": 0,
+                                        "y": 100
+                                    }
+                                ]
+                            },
+                            "5": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0,
+                                "pointPostion": [
+                                    {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 100
+                                    },
+                                    {
+                                        "x": 0,
+                                        "y": 100
+                                    }
+                                ]
+                            },
+                            "6": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0,
+                                "pointPostion": [
+                                    {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 0
+                                    },
+                                    {
+                                        "x": 100,
+                                        "y": 100
+                                    },
+                                    {
+                                        "x": 0,
+                                        "y": 100
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ],
+                [
+                    {
+                        "picUrlIndex": 1,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -16,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -63,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    }
+                ],
+                [
+                    {
+                        "picUrlIndex": 2,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -31,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    }
+                ]
+            ]
+        },
+        {
+            "id": 2,
+            "frameImageInfo": [
+                [
+                    {
+                        "picUrlIndex": 4,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -31,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -31,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 5,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -31,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -32,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 6,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -31,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -32,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 7,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -31,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -32,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    }
+                ],
+                [
+                    {
+                        "picUrlIndex": 12,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -48,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -63,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 13,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -48,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -64,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 14,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -48,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -64,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 15,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -48,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -64,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    }
+                ],
+                [
+                    {
+                        "picUrlIndex": 16,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -16,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -63,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 17,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -16,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -64,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 18,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -16,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -64,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 19,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -16,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -64,
+                                "x": -16,
+                                "height": 64,
+                                "width": 32,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    }
+                ],
+                [
+                    {
+                        "picUrlIndex": 8,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -31,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 9,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -32,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 10,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -32,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    },
+                    {
+                        "picUrlIndex": 11,
+                        "rect": [
+                            0,
+                            0,
+                            64,
+                            64
+                        ],
+                        "x": -32,
+                        "y": -63,
+                        "width": 64,
+                        "height": 64,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0,
+                        "frameHelper": {
+                            "1": {
+                                "y": -32,
+                                "x": -32,
+                                "height": 32,
+                                "width": 64,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "2": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "3": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            },
+                            "4": {
+                                "y": 0,
+                                "x": 0,
+                                "height": 100,
+                                "width": 100,
+                                "radius": 20,
+                                "type": 0,
+                                "rotation": 0
+                            }
+                        }
+                    }
+                ]
+            ]
+        }
+    ],
+    "id": 1033
+}

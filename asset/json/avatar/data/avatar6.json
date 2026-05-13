@@ -1,0 +1,214 @@
+{
+    "picUrls": [
+        "editorAsset/img/empty.png"
+    ],
+    "oriMode": 4,
+    "autoFlip": true,
+    "refObjs": {
+        "1": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "2": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "3": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "4": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "5": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "6": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        }
+    },
+    "helperSetting": {
+        "1": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        },
+        "2": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        },
+        "3": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        },
+        "4": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        },
+        "5": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        },
+        "6": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        }
+    },
+    "helperType": 0,
+    "referenceMode": false,
+    "referenceID": 1,
+    "parts": [
+        {
+            "id": 0,
+            "showOnEditor": true,
+            "mouseEventEnabledInEditor": true
+        }
+    ],
+    "actionListArr": [
+        {
+            "id": 1,
+            "frameImageInfo": []
+        }
+    ],
+    "id": 6
+}

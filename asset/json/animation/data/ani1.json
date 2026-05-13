@@ -1,0 +1,106 @@
+{
+    "totalFrame": 1,
+    "imageSources": [
+        null,
+        {
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "height": 5,
+            "url": "asset/image/avatar/character/Dboy/weapon/bullets/Bullets_2.png"
+        }
+    ],
+    "layers": [
+        {
+            "type": 0,
+            "name": "[#GAME_THE_TARGET_LAYER]",
+            "children": [],
+            "frames": [
+                {
+                    "index": 0,
+                    "frameinterpolationEnabled": true,
+                    "x": 0,
+                    "y": 0,
+                    "rotation": 0,
+                    "alpha": 1,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "materialData": [
+                        {
+                            "materials": []
+                        }
+                    ]
+                }
+            ],
+            "isHitEffect": false,
+            "ishide": false,
+            "islock": false
+        },
+        {
+            "type": 1,
+            "name": "layer",
+            "children": [],
+            "frames": [
+                {
+                    "index": 0,
+                    "frameinterpolationEnabled": true,
+                    "materialData": [
+                        {
+                            "materials": []
+                        }
+                    ],
+                    "horizontalReversal": false,
+                    "x": -7,
+                    "y": -7,
+                    "rotation": 0,
+                    "alpha": 1,
+                    "width": 15,
+                    "height": 15,
+                    "imageSource": 1,
+                    "blendModeType": 0
+                }
+            ],
+            "isHitEffect": false,
+            "ishide": false,
+            "islock": false
+        },
+        {
+            "type": 4,
+            "name": "子弹碰撞",
+            "children": [],
+            "frames": [
+                {
+                    "index": 0,
+                    "frameinterpolationEnabled": true,
+                    "radius": 50,
+                    "type": 0,
+                    "x": -7,
+                    "y": -7,
+                    "width": 15,
+                    "height": 15,
+                    "rotation": 0,
+                    "points": [
+                        0,
+                        0,
+                        100,
+                        0,
+                        50,
+                        -100
+                    ],
+                    "materialData": [
+                        {
+                            "materials": []
+                        }
+                    ]
+                }
+            ],
+            "isHitEffect": false,
+            "ishide": false,
+            "islock": false,
+            "refObjId": 1
+        }
+    ],
+    "isParticle": false,
+    "id": 1,
+    "particleData": null
+}

@@ -1,0 +1,531 @@
+{
+    "picUrls": [
+        "asset/image/avatar/character/aki/AKI_run.png",
+        "asset/image/avatar/character/aki/AKI_scan.png",
+        "asset/image/avatar/character/aki/AKI_standby.png"
+    ],
+    "oriMode": 1,
+    "autoFlip": true,
+    "refObjs": {
+        "1": {
+            "y": -62,
+            "x": -38,
+            "height": 62,
+            "width": 51,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": -38,
+                    "y": -62
+                },
+                {
+                    "x": 13,
+                    "y": -62
+                },
+                {
+                    "x": 13,
+                    "y": 0
+                },
+                {
+                    "x": -38,
+                    "y": 0
+                }
+            ]
+        },
+        "2": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "3": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "4": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "5": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        },
+        "6": {
+            "y": 0,
+            "x": 0,
+            "height": 100,
+            "width": 100,
+            "radius": 20,
+            "type": 0,
+            "rotation": 0,
+            "pointPostion": [
+                {
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 0
+                },
+                {
+                    "x": 100,
+                    "y": 100
+                },
+                {
+                    "x": 0,
+                    "y": 100
+                }
+            ]
+        }
+    },
+    "helperSetting": {
+        "1": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": true
+        },
+        "2": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "3": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "4": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "5": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        },
+        "6": {
+            "mouseEventEnabledInEditor": true,
+            "showOnEditor": false
+        }
+    },
+    "helperType": 0,
+    "referenceMode": false,
+    "referenceID": 1,
+    "parts": [
+        {
+            "id": 0,
+            "showOnEditor": true,
+            "mouseEventEnabledInEditor": true,
+            "__partImgIndex": 0
+        }
+    ],
+    "actionListArr": [
+        {
+            "id": 1,
+            "frameImageInfo": [
+                [
+                    {
+                        "picUrlIndex": 2,
+                        "rect": [
+                            0,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 2,
+                        "rect": [
+                            -68,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 2,
+                        "rect": [
+                            -136,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 2,
+                        "rect": [
+                            -204,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    }
+                ]
+            ]
+        },
+        {
+            "id": 2,
+            "frameImageInfo": [
+                [
+                    {
+                        "picUrlIndex": 0,
+                        "rect": [
+                            0,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 0,
+                        "rect": [
+                            -68,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 0,
+                        "rect": [
+                            -136,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 0,
+                        "rect": [
+                            -204,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 0,
+                        "rect": [
+                            -272,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    },
+                    {
+                        "picUrlIndex": 0,
+                        "rect": [
+                            -340,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    }
+                ]
+            ]
+        },
+        {
+            "id": 14,
+            "frameImageInfo": [
+                [
+                    {
+                        "picUrlIndex": 1,
+                        "rect": [
+                            0,
+                            0,
+                            68,
+                            105
+                        ],
+                        "x": -34,
+                        "y": -99,
+                        "width": 68,
+                        "height": 105,
+                        "rotation": 0,
+                        "alpha": 1,
+                        "hue": 0,
+                        "blur": 0,
+                        "tonal_r": 0,
+                        "tonal_g": 0,
+                        "tonal_b": 0,
+                        "tonal_gray": 0,
+                        "tonal_mr": 1,
+                        "tonal_mg": 1,
+                        "tonal_mb": 1,
+                        "isAnchor": false,
+                        "anchorX": 0,
+                        "anchorY": 0
+                    }
+                ]
+            ]
+        }
+    ],
+    "id": 16
+}
